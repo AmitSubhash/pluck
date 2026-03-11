@@ -4,6 +4,8 @@
 
 Download any Google Doc, Sheet, Slide, or Drawing -- even when the owner has disabled the download button.
 
+**Live:** https://pluck-fawn.vercel.app
+
 ---
 
 ## The Problem
@@ -70,6 +72,7 @@ No login required. No data stored server-side. Recent downloads are saved to `lo
 
 ```bash
 git clone https://github.com/AmitSubhash/pluck
+
 cd pluck
 npm install
 npm run dev
